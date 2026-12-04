@@ -235,3 +235,13 @@ footer a,.text-link{min-height:44px;display:inline-flex;align-items:center}
 /* Preserve full desktop wording while keeping mobile sentences complete. */
 .mobile-copy{display:none}
 @media(max-width:650px){.desktop-copy{display:none}.mobile-copy{display:inline}}
+
+/* Homepage feature: full picture, user-initiated playback and audio. */
+.home-feature-video{width:calc(75% - 20px);margin-inline:auto;align-self:center}.home-feature-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#170e12;filter:drop-shadow(0 0 6px #fff3d52e) drop-shadow(0 0 15px #d5ab6826)}
+@media(max-width:650px){.home-feature-video{width:100%}}
+
+.media-slideshow{margin-bottom:48px}
+
+/* Nine notable shows, read down each of three columns. */
+.notable-shows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,auto);grid-auto-flow:column;gap:12px 28px;list-style:none;padding:0;line-height:1.35}.notable-shows li{min-width:0;overflow-wrap:break-word}
+@media(max-width:650px){.notable-shows{font-size:17px;gap:14px 12px}}
